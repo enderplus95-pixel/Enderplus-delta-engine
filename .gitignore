@@ -1,0 +1,17 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor and IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary and log files
+*.tmp
+*.log
+
+# Build output (keep generated output out of source control unless the project documents otherwise)
+build/
+dist/
