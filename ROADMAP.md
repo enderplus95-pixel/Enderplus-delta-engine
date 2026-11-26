@@ -7,7 +7,8 @@ This roadmap records possible directions for the project. Items below are propos
 - [x] Add project purpose and status documentation.
 - [x] Document a small-game planning workflow.
 - [x] Add concepts and asset-rights guidance.
-- [ ] Decide and document the project’s technical stack.
+- [x] Add a minimal Godot 4 prototype with a menu, movable placeholder player, sample interaction, and shader examples.
+- [ ] Decide which prototype capabilities should become supported project features.
 
 ## Stage 2 — Define a useful first tool
 
@@ -18,9 +19,9 @@ This roadmap records possible directions for the project. Items below are propos
 
 ## Stage 3 — Build and verify
 
-- [ ] Implement the first agreed capability.
-- [ ] Add setup and usage instructions based on verified behavior.
-- [ ] Test the documented workflow on a clean environment.
+- [ ] Add automated tests and verify the project in a clean Godot 4 environment.
+- [ ] Add room boundaries and a documented content workflow.
+- [ ] Implement the first agreed creator-focused capability.
 - [ ] Track known limitations and bugs.
 
 ## Stage 4 — Iterate responsibly

@@ -1,0 +1,57 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/game.gd" id="1_game_script"]
+[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="2_player"]
+[ext_resource type="Shader" path="res://shaders/scanlines.gdshader" id="3_scanlines"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_scanlines"]
+shader = ExtResource("3_scanlines")
+
+[node name="Game" type="Node2D"]
+script = ExtResource("1_game_script")
+
+[node name="RoomFloor" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(32, 32, 608, 32, 608, 328, 32, 328)
+color = Color(0.075, 0.09, 0.15, 1)
+
+[node name="RoomBorder" type="Line2D" parent="."]
+points = PackedVector2Array(32, 32, 608, 32, 608, 328, 32, 328, 32, 32)
+width = 3.0
+default_color = Color(0.35, 0.9, 0.75, 1)
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+position = Vector2(320, 180)
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="ScanlineOverlay" type="ColorRect" parent="UI"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+material = SubResource("ShaderMaterial_scanlines")
+color = Color(1, 1, 1, 1)
+
+[node name="Instructions" type="Label" parent="UI"]
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 10.0
+offset_bottom = 34.0
+mouse_filter = 2
+text = "Move: Arrow keys / WASD     Interact: E     Dismiss: Space     Menu: Esc"
+horizontal_alignment = 1
+
+[node name="DialogueBox" type="PanelContainer" parent="UI"]
+visible = false
+anchors_preset = 12
+anchor_left = 0.1
+anchor_top = 0.72
+anchor_right = 0.9
+anchor_bottom = 0.94
+mouse_filter = 2
+
+[node name="DialogueText" type="Label" parent="UI/DialogueBox"]
+layout_mode = 2
+text = ""
+autowrap_mode = 3
+horizontal_alignment = 1
+vertical_alignment = 1

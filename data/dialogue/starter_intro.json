@@ -1,0 +1,9 @@
+{
+  "id": "starter_intro",
+  "title": "Sample dialogue",
+  "note": "Replace this text with original writing before sharing your project.",
+  "lines": [
+    { "speaker": "Narrator", "text": "A quiet room, waiting for a story." },
+    { "speaker": "Narrator", "text": "This sample is only a placeholder." }
+  ]
+}

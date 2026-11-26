@@ -1,0 +1,8 @@
+{
+  "id": "starter_room",
+  "name": "The Quiet Room",
+  "description": "A placeholder room record for an original project.",
+  "spawn": { "x": 320, "y": 180 },
+  "exits": [],
+  "interactions": ["sample_notice"]
+}

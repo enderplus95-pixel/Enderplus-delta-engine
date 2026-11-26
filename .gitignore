@@ -12,6 +12,12 @@ Thumbs.db
 *.tmp
 *.log
 
-# Build output (keep generated output out of source control unless the project documents otherwise)
+# Godot generated/imported files
+.godot/
+.import/
+export.cfg
+export_presets.cfg
+
+# Build output
 build/
 dist/
